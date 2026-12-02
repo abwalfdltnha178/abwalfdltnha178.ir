@@ -54,8 +54,8 @@ ol {
 
 .glass-shell {
   background: var(--surface-shell);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+ /* backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);*/
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-shell);
