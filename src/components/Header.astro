@@ -1,6 +1,7 @@
 ---
 import { siteConfig } from '../data/site';
 import { headerNavItems } from '../data/navigation';
+import atLogo from '../assets/AT.svg';
 
 interface Props {
   currentPath?: string;
@@ -17,7 +18,14 @@ const isActive = (href: string) => {
 <header class="site-header glass-nav-bar liquid-glass" data-thickness="36">
   <div class="header-inner">
     <a href="/" class="brand-link" aria-label={`صفحه اصلی ${siteConfig.name}`}>
-      <span class="brand-mark">AT</span>
+      <img
+    src={atLogo.src}
+    alt={`لوگوی ${siteConfig.name}`}
+    width="42"
+    height="42"
+    class="brand-logo"
+    decoding="async"
+  />
       <span class="brand-meta">
         <strong>{siteConfig.name}</strong>
         <small>{siteConfig.domain}</small>
@@ -113,6 +121,15 @@ const isActive = (href: string) => {
   box-shadow: none !important;
 }
 /*پایان آزمایش*/
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
   .site-header {
     position: sticky;
     top: 12px;
