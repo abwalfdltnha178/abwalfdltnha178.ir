@@ -28,4 +28,18 @@
   --container-max: 1360px;
   --transition-fast: 0.2s ease;
   --transition-base: 0.3s ease;
+color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0b0e17;
+    --surface-elevated: rgba(20, 26, 42, 0.86);
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --border-hairline: rgba(255, 255, 255, 0.14);
+    --accent-primary: #818cf8;
+    --accent-secondary: #a855f7;
+    color-scheme: dark;
+  }
 }
