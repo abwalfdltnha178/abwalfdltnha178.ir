@@ -27,12 +27,7 @@ const items = await getCollection('lab');
           {
             items.map((item) => (
               <article
-                class="liquid-glass lab-card"
-                data-thickness="40"
-                data-blur="3"
-                data-tint="255,255,255"
-                data-tint-opacity="0.72"
-              >
+                class="liquid-glass lab-card">
                 <span class="lab-topic">{item.data.topic}</span>
                 <h2>{item.data.title}</h2>
                 <p>{item.data.description}</p>
