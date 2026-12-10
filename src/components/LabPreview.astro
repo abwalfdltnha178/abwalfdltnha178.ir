@@ -17,7 +17,7 @@ const labItems = await getCollection('lab');
       <div class="lab-grid">
         {
           labItems.map((item) => (
-            <article class="liquid-glass lab-card" data-thickness="40" data-blur="3" data-tint="255,255,255" data-tint-opacity="0.7">
+            <article class="liquid-glass lab-card">
               <span class="lab-topic">{item.data.topic}</span>
               <h3>{item.data.title}</h3>
               <p>{item.data.description}</p>
@@ -27,7 +27,7 @@ const labItems = await getCollection('lab');
         }
       </div>
     ) : (
-      <div class="liquid-glass lab-card" data-thickness="40" data-blur="3" data-tint="255,255,255" data-tint-opacity="0.72">
+      <div class="liquid-glass lab-card">
         <h3>آزمایش‌های در حال ثبت</h3>
         <p>
           تجربه‌های رابط کاربری شیشه‌ای، معماری کامپوننتی Astro و یادداشت‌های فنی به‌زودی در این بخش قرار می‌گیرند.
