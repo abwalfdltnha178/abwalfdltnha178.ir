@@ -18,7 +18,7 @@ const sortedProjects = allProjects.sort((a, b) => a.data.order - b.data.order);
       <div class="portfolio-grid">
         {
           sortedProjects.map((project) => (
-            <article class="liquid-glass portfolio-card" data-thickness="40" data-blur="3" data-tint="255,255,255" data-tint-opacity="0.7">
+            <article class="liquid-glass portfolio-card">
               <h3>{project.data.title}</h3>
               <p>{project.data.description}</p>
               {
@@ -36,7 +36,7 @@ const sortedProjects = allProjects.sort((a, b) => a.data.order - b.data.order);
         }
       </div>
     ) : (
-      <div class="liquid-glass portfolio-empty" data-thickness="40" data-blur="3" data-tint="255,255,255" data-tint-opacity="0.72">
+      <div class="liquid-glass portfolio-empty">
         <h3>بخش نمونه‌کارها در حال تکمیل است</h3>
         <p>
           در حال حاضر خودِ این وب‌سایت روی دامنه abwalfdltnha178.ir در حال ساخت و توسعه است و جزئیات پروژه‌ها به‌تدریج در بخش نمونه‌کارها منتشر می‌شوند.
