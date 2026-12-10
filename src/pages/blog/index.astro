@@ -36,12 +36,7 @@ const formatFaDate = (date: Date) =>
           {
             posts.map((post) => (
               <article
-                class="liquid-glass content-card"
-                data-thickness="40"
-                data-blur="3"
-                data-tint="255,255,255"
-                data-tint-opacity="0.72"
-              >
+                class="liquid-glass content-card">
                 <div class="card-meta">
                   <span class="card-badge">{post.data.category}</span>
                   <time datetime={post.data.pubDate.toISOString()}>
