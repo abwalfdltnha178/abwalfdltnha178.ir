@@ -33,12 +33,7 @@ const statusLabels: Record<string, string> = {
           {
             projects.map((project) => (
               <article
-                class="liquid-glass project-card"
-                data-thickness="40"
-                data-blur="3"
-                data-tint="255,255,255"
-                data-tint-opacity="0.72"
-              >
+                class="liquid-glass project-card">
                 <span class="status-badge">{statusLabels[project.data.status] ?? project.data.status}</span>
                 <h2>{project.data.title}</h2>
                 <p>{project.data.description}</p>
