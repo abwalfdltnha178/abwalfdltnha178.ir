@@ -62,3 +62,61 @@
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  .liquid-glass {
+    background-color: rgba(64, 82, 115, 0.32);
+    border-color: rgba(170, 185, 220, 0.25);
+    color: #D0D7E5;
+  }
+
+  .liquid-glass:hover {
+    background-color: rgba(105, 75, 170, 0.34);
+    border-color: rgba(167, 139, 250, 0.65);
+    box-shadow: 0 14px 32px rgba(110, 75, 200, 0.16);
+  }
+
+  .liquid-glass h1,
+  .liquid-glass h2,
+  .liquid-glass h3 {
+    color: #FFFFFF;
+  }
+
+  .liquid-glass p {
+    color: #D0D7E5;
+  }
+
+  .liquid-glass > .lg-layer,
+  .liquid-glass .lg-refraction,
+  .liquid-glass .lg-tint {
+    background-color: transparent;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .liquid-glass {
+    background-color: rgba(64, 82, 115, 0.32);
+    border-color: rgba(170, 185, 220, 0.25);
+    color: #D0D7E5;
+  }
+
+  .liquid-glass:hover {
+    background-color: rgba(105, 75, 170, 0.34);
+    border-color: rgba(167, 139, 250, 0.65);
+    box-shadow: 0 14px 32px rgba(110, 75, 200, 0.16);
+  }
+
+  .liquid-glass h1,
+  .liquid-glass h2,
+  .liquid-glass h3 {
+    color: #FFFFFF;
+  }
+
+  .liquid-glass p {
+    color: #D0D7E5;
+  }
+
+  .liquid-glass > .lg-layer,
+  .liquid-glass .lg-refraction,
+  .liquid-glass .lg-tint {
+    background-color: transparent;
+  }
+}
