@@ -108,3 +108,24 @@ ol {
     animation-duration: 0.01ms !important;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #0b0e17;
+    background-image: none;
+    color: #f1f5f9;
+  }
+
+  .site-shell {
+    background-color: #0b0e17;
+    background-image: none;
+    color: #f1f5f9;
+  }
+
+  .glass-shell {
+    background-color: rgba(18, 24, 41, 0.88);
+    background-image: none;
+    color: #f1f5f9;
+    border-color: rgba(255, 255, 255, 0.14);
+  }
+}
