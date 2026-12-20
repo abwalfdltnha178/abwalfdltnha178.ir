@@ -1,7 +1,7 @@
 :root {
   --bg-page: #eef1f6;
   --surface-shell: rgba(255, 255, 255, 0.9);
-  --surface-card: rgba(255, 255, 255, 0.72);
+  --surface-card: rgba(255, 255, 255, 0.3);
   --surface-elevated: rgba(255, 255, 255, 0.95);
 
   --text-primary: #171923;
