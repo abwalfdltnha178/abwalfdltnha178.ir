@@ -9,7 +9,7 @@ export class LiquidGlass {
       specularOpacity: 0.6,
       specularSat: 0,
       tintColor: '255,255,255',
-      tintOpacity: 0.08,
+      tintOpacity: 0.05,
       innerShadow: 'rgba(255,255,255,0.12)',
       innerShadowBlur: 10,
       innerShadowSpread: 0,
