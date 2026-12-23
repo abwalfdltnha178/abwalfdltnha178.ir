@@ -11,7 +11,9 @@ export default defineConfig({
       cssVariable: '--font-sans',
       weights: [600, 700, 800],
       styles: ['normal'],
-      subsets: ['arabic', 'latin'],
+      subsets: ['arabic'],
+      fallbacks: ['Tahoma', 'Segoe UI', 'Arial', 'sans-serif'],
+      optimizedFallbacks: true,
     },
   ],
 });
